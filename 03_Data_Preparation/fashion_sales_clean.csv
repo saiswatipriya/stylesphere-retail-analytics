@@ -1,0 +1,100 @@
+﻿Order ID,Order Date,Ship Mode,Customer ID,Country,City,State,Region,Product ID,Category,Sub-Category,Sales,Quantity,Discount,Profit,Year,Month Number,Month Name,Quarter,Profit Margin
+CA-2018-152156,08/11/18,Second Class,CG-12520,United States ,Henderson,Kentucky,South,FUR-BO-10001798,Footwear,Flip flops,261.96,2,0.00,41.914,2018,11,November,Q4,16%
+CA-2018-152156,08/11/18,Second Class,CG-12520,United States ,Henderson,Kentucky,South,FUR-CH-10000454,Footwear,Sport shoes,731.94,3,0.00,219.582,2018,11,November,Q4,30%
+CA-2018-138688,12/06/18,Second Class,DV-13045,United States ,Los Angeles,California,West,OFF-LA-10000240,Clothing,Socks,14.62,2,0.00,6.871,2018,6,June,Q2,47%
+US-2018-108966,11/10/18,Standard Class,SO-20335,United States ,Fort Lauderdale,Florida,South,FUR-TA-10000577,Footwear,Heels & Flats,957.58,5,0.45,-383.031,2018,10,October,Q4,-40%
+US-2018-108966,11/10/18,Standard Class,SO-20335,United States ,Fort Lauderdale,Florida,South,OFF-ST-10000760,Clothing,Tops,22.37,2,0.20,2.516,2018,10,October,Q4,11%
+CA-2018-115812,09/06/18,Standard Class,BH-11710,United States ,Los Angeles,California,West,FUR-FU-10001487,Footwear,Sneakers,48.86,7,0.00,14.169,2018,6,June,Q2,29%
+CA-2018-115812,09/06/18,Standard Class,BH-11710,United States ,Los Angeles,California,West,OFF-AR-10002833,Clothing,Jackets,7.28,4,0.00,1.966,2018,6,June,Q2,27%
+CA-2018-115812,09/06/18,Standard Class,BH-11710,United States ,Los Angeles,California,West,TEC-PH-10002275,Accessories,Bags,907.15,6,0.20,90.715,2018,6,June,Q2,10%
+CA-2018-115812,09/06/18,Standard Class,BH-11710,United States ,Los Angeles,California,West,OFF-BI-10003910,Clothing,Dresses,18.50,3,0.20,5.783,2018,6,June,Q2,31%
+CA-2018-115812,09/06/18,Standard Class,BH-11710,United States ,Los Angeles,California,West,OFF-AP-10002892,Clothing,Jeans,114.90,5,0.00,34.470,2018,6,June,Q2,30%
+CA-2018-115812,09/06/18,Standard Class,BH-11710,United States ,Los Angeles,California,West,FUR-TA-10001539,Footwear,Heels & Flats,1706.18,9,0.20,85.309,2018,6,June,Q2,5%
+CA-2018-115812,09/06/18,Standard Class,BH-11710,United States ,Los Angeles,California,West,TEC-PH-10002033,Accessories,Bags,911.42,4,0.20,68.357,2018,6,June,Q2,8%
+CA-2018-114412,15/04/18,Standard Class,AA-10480,United States ,Concord,North Carolina,South,OFF-PA-10002365,Clothing,Formals,15.55,3,0.20,5.443,2018,4,April,Q2,35%
+CA-2018-161389,05/12/18,Standard Class,IM-15070,United States ,Seattle,Washington,West,OFF-BI-10003656,Clothing,Dresses,407.98,3,0.20,132.592,2018,12,December,Q4,33%
+US-2018-118983,22/11/18,Standard Class,Sport shoes-14815,United States ,Fort Worth,Texas,Central,OFF-AP-10002311,Clothing,Jeans,68.81,5,0.80,-123.858,2018,11,November,Q4,-180%
+US-2018-118983,22/11/18,Standard Class,Sport shoes-14815,United States ,Fort Worth,Texas,Central,OFF-BI-10000756,Clothing,Dresses,2.54,3,0.80,-3.816,2018,11,November,Q4,-150%
+CA-2018-105893,11/11/18,Standard Class,PK-19075,United States ,Madison,Wisconsin,Central,OFF-ST-10004186,Clothing,Tops,665.88,6,0.00,13.318,2018,11,November,Q4,2%
+CA-2018-167164,13/05/18,Second Class,AG-10270,United States ,West Jordan,Utah,West,OFF-ST-10000107,Clothing,Tops,55.50,2,0.00,9.990,2018,5,May,Q2,18%
+CA-2018-143336,27/08/18,Second Class,ZD-21925,United States ,San Francisco,California,West,OFF-AR-10003056,Clothing,Jackets,8.56,2,0.00,2.482,2018,8,August,Q3,29%
+CA-2018-143336,27/08/18,Second Class,ZD-21925,United States ,San Francisco,California,West,TEC-PH-10001949,Accessories,Bags,213.48,3,0.20,16.011,2018,8,August,Q3,7%
+CA-2018-143336,27/08/18,Second Class,ZD-21925,United States ,San Francisco,California,West,OFF-BI-10002215,Clothing,Dresses,22.72,4,0.20,7.384,2018,8,August,Q3,33%
+CA-2018-137330,09/12/18,Standard Class,KB-16585,United States ,Fremont,Nebraska,Central,OFF-AR-10000246,Clothing,Jackets,19.46,7,0.00,5.060,2018,12,December,Q4,26%
+CA-2018-137330,09/12/18,Standard Class,KB-16585,United States ,Fremont,Nebraska,Central,OFF-AP-10001492,Clothing,Jeans,60.34,7,0.00,15.688,2018,12,December,Q4,26%
+US-2018-156909,16/07/18,Second Class,SF-20065,United States ,Philadelphia,Pennsylvania,East,FUR-CH-10002774,Footwear,Sport shoes,71.37,2,0.30,-1.020,2018,7,July,Q3,-1%
+CA-2018-106320,25/09/18,Standard Class,EB-13870,United States ,Orem,Utah,West,FUR-TA-10000577,Footwear,Heels & Flats,1044.63,3,0.00,240.265,2018,9,September,Q3,23%
+CA-2018-121755,16/01/18,Second Class,EH-13945,United States ,Los Angeles,California,West,OFF-BI-10001634,Clothing,Dresses,11.65,2,0.20,4.222,2018,1,January,Q1,36%
+CA-2018-121755,16/01/18,Second Class,EH-13945,United States ,Los Angeles,California,West,TEC-AC-10003027,Accessories,Belts,90.57,3,0.00,11.774,2018,1,January,Q1,13%
+US-2018-150630,17/09/18,Standard Class,TB-21520,United States ,Philadelphia,Pennsylvania,West,FUR-BO-10004834,Footwear,Flip flops,3083.43,7,0.50,-1665.052,2018,9,September,Q3,-54%
+US-2018-150630,17/09/18,Standard Class,TB-21520,United States ,Philadelphia,Pennsylvania,West,OFF-BI-10000474,Clothing,Dresses,9.62,2,0.70,-7.053,2018,9,September,Q3,-73%
+US-2018-150630,17/09/18,Standard Class,TB-21520,United States ,Philadelphia,Pennsylvania,West,FUR-FU-10004848,Footwear,Sneakers,124.20,3,0.20,15.525,2018,9,September,Q3,13%
+US-2018-150630,17/09/18,Standard Class,TB-21520,United States ,Philadelphia,Pennsylvania,West,OFF-EN-10001509,Clothing,T-shirts ,3.26,2,0.20,1.102,2018,9,September,Q3,34%
+US-2018-150630,17/09/18,Standard Class,TB-21520,United States ,Philadelphia,Pennsylvania,West,OFF-AR-10004042,Clothing,Jackets,86.30,6,0.20,9.709,2018,9,September,Q3,11%
+US-2018-150630,17/09/18,Standard Class,TB-21520,United States ,Philadelphia,Pennsylvania,West,OFF-BI-10001525,Clothing,Dresses,6.86,6,0.70,-5.715,2018,9,September,Q3,-83%
+US-2018-150630,17/09/18,Standard Class,TB-21520,United States ,Philadelphia,Pennsylvania,West,OFF-AR-10001683,Clothing,Jackets,15.76,2,0.20,3.546,2018,9,September,Q3,23%
+CA-2018-107727,19/10/18,Second Class,MA-17560,United States ,Houston,Texas,Central,OFF-PA-10000249,Clothing,Formals,29.47,3,0.20,9.947,2018,10,October,Q4,34%
+CA-2018-117590,08/12/18,First Class,GH-14485,United States ,Richardson,Texas,Central,TEC-PH-10004977,Accessories,Bags,1097.54,7,0.20,123.474,2018,12,December,Q4,11%
+CA-2018-117590,08/12/18,First Class,GH-14485,United States ,Richardson,Texas,Central,FUR-FU-10003664,Footwear,Sneakers,190.92,5,0.60,-147.963,2018,12,December,Q4,-78%
+CA-2018-117415,27/12/18,Standard Class,SN-20710,United States ,Houston,Texas,Central,OFF-EN-10002986,Clothing,T-shirts ,113.33,9,0.20,35.415,2018,12,December,Q4,31%
+CA-2018-117415,27/12/18,Standard Class,SN-20710,United States ,Houston,Texas,Central,FUR-BO-10002545,Footwear,Flip flops,532.40,3,0.32,-46.976,2018,12,December,Q4,-9%
+CA-2018-117415,27/12/18,Standard Class,SN-20710,United States ,Houston,Texas,Central,FUR-CH-10004218,Footwear,Sport shoes,212.06,3,0.30,-15.147,2018,12,December,Q4,-7%
+CA-2018-117415,27/12/18,Standard Class,SN-20710,United States ,Houston,Texas,Central,TEC-PH-10000486,Accessories,Bags,371.17,4,0.20,41.756,2018,12,December,Q4,11%
+CA-2018-120999,10/09/18,Standard Class,LC-16930,United States ,Naperville,Illinois,North,TEC-PH-10004093,Accessories,Bags,147.17,4,0.20,16.556,2018,9,September,Q3,11%
+CA-2018-101343,17/07/18,Standard Class,RA-19885,United States ,Los Angeles,California,West,OFF-ST-10003479,Clothing,Tops,77.88,2,0.00,3.894,2018,7,July,Q3,5%
+CA-2018-139619,19/09/18,Standard Class,ES-14080,United States ,Melbourne,Florida,North,OFF-ST-10003282,Clothing,Tops,95.62,2,0.20,9.562,2018,9,September,Q3,10%
+CA-2018-118255,11/03/18,First Class,ON-18715,United States ,Eagan,Minnesota,Central,TEC-AC-10000171,Accessories,Belts,45.98,2,0.00,19.771,2018,3,March,Q1,43%
+CA-2018-118255,11/03/18,First Class,ON-18715,United States ,Eagan,Minnesota,Central,OFF-BI-10003291,Clothing,Dresses,17.46,2,0.00,8.206,2018,3,March,Q1,47%
+CA-2018-146703,20/10/18,Second Class,PO-18865,United States ,Westland,Michigan,Central,OFF-ST-10001713,Clothing,Tops,211.96,4,0.00,8.478,2018,10,October,Q4,4%
+CA-2018-169194,20/06/18,Standard Class,LH-16900,United States ,Dover,Delaware,East,TEC-AC-10002167,Accessories,Belts,45.00,3,0.00,4.950,2018,6,June,Q2,11%
+CA-2018-169194,20/06/18,Standard Class,LH-16900,United States ,Dover,Delaware,East,TEC-PH-10003988,Accessories,Bags,21.80,2,0.00,6.104,2018,6,June,Q2,28%
+CA-2018-115742,18/04/18,Standard Class,DP-13000,United States ,New Albany,Indiana,Central,OFF-BI-10004410,Clothing,Dresses,38.22,6,0.00,17.963,2018,4,April,Q2,47%
+CA-2018-115742,18/04/18,Standard Class,DP-13000,United States ,New Albany,Indiana,Central,OFF-LA-10002762,Clothing,Socks,75.18,6,0.00,35.335,2018,4,April,Q2,47%
+CA-2018-115742,18/04/18,Standard Class,DP-13000,United States ,New Albany,Indiana,Central,FUR-FU-10001706,Footwear,Sneakers,6.16,2,0.00,2.957,2018,4,April,Q2,48%
+CA-2018-115742,18/04/18,Standard Class,DP-13000,United States ,New Albany,Indiana,Central,FUR-CH-10003061,Footwear,Sport shoes,89.99,1,0.00,17.098,2018,4,April,Q2,19%
+CA-2018-105816,11/12/18,Standard Class,JM-15265,United States ,New York City,New York,North,OFF-FA-10000304,Clothing,Nightwear,15.26,7,0.00,6.257,2018,12,December,Q4,41%
+CA-2018-105816,11/12/18,Standard Class,JM-15265,United States ,New York City,New York,North,TEC-PH-10002447,Accessories,Bags,1029.95,5,0.00,298.686,2018,12,December,Q4,29%
+CA-2018-111682,17/06/18,First Class,TB-21055,United States ,Troy,New York,North,OFF-ST-10000604,Clothing,Tops,208.56,6,0.00,52.140,2018,6,June,Q2,25%
+CA-2018-111682,17/06/18,First Class,TB-21055,United States ,Troy,New York,North,OFF-PA-10001569,Clothing,Formals,32.40,5,0.00,15.552,2018,6,June,Q2,48%
+CA-2018-111682,17/06/18,First Class,TB-21055,United States ,Troy,New York,North,FUR-CH-10003968,Footwear,Sport shoes,319.41,5,0.10,7.098,2018,6,June,Q2,2%
+CA-2018-111682,17/06/18,First Class,TB-21055,United States ,Troy,New York,North,OFF-PA-10000587,Clothing,Formals,14.56,2,0.00,6.989,2018,6,June,Q2,48%
+CA-2018-111682,17/06/18,First Class,TB-21055,United States ,Troy,New York,North,TEC-AC-10002167,Accessories,Belts,30.00,2,0.00,3.300,2018,6,June,Q2,11%
+CA-2018-111682,17/06/18,First Class,TB-21055,United States ,Troy,New York,North,OFF-BI-10001460,Clothing,Dresses,48.48,4,0.20,16.362,2018,6,June,Q2,34%
+CA-2018-111682,17/06/18,First Class,TB-21055,United States ,Troy,New York,North,OFF-AR-10001868,Clothing,Jackets,1.68,1,0.00,0.840,2018,6,June,Q2,50%
+CA-2018-135545,24/11/18,Standard Class,KM-16720,United States ,Los Angeles,California,West,TEC-AC-10004633,Accessories,Belts,13.98,2,0.00,6.151,2018,11,November,Q4,44%
+CA-2018-135545,24/11/18,Standard Class,KM-16720,United States ,Los Angeles,California,West,OFF-BI-10001078,Clothing,Dresses,25.82,6,0.20,9.361,2018,11,November,Q4,36%
+CA-2018-135545,24/11/18,Standard Class,KM-16720,United States ,Los Angeles,California,West,OFF-PA-10003892,Clothing,Formals,146.73,3,0.00,68.963,2018,11,November,Q4,47%
+CA-2018-135545,24/11/18,Standard Class,KM-16720,United States ,Los Angeles,California,West,FUR-FU-10000397,Footwear,Sneakers,79.76,4,0.00,22.333,2018,11,November,Q4,28%
+US-2018-164175,30/04/18,Standard Class,PS-18970,United States ,Chicago,Illinois,Central,FUR-CH-10001146,Footwear,Sport shoes,213.12,5,0.30,-15.223,2018,4,April,Q2,-7%
+CA-2018-106376,05/12/18,Standard Class,BS-11590,United States ,Gilbert,Arizona,West,OFF-AR-10002671,Clothing,Jackets,1113.02,8,0.20,111.302,2018,12,December,Q4,10%
+CA-2018-106376,05/12/18,Standard Class,BS-11590,United States ,Gilbert,Arizona,West,TEC-PH-10002726,Accessories,Bags,167.97,4,0.20,62.988,2018,12,December,Q4,38%
+CA-2018-119823,04/06/18,First Class,KD-16270,United States ,Springfield,Virginia,South,OFF-PA-10000482,Clothing,Formals,75.88,2,0.00,35.664,2018,6,June,Q2,47%
+CA-2018-106075,18/09/18,Standard Class,HM-14980,United States ,New York City,New York,East,OFF-BI-10004654,Clothing,Dresses,4.62,1,0.20,1.731,2018,9,September,Q3,38%
+CA-2018-114440,14/09/18,Second Class,TB-21520,United States ,Jackson,Michigan,Central,OFF-PA-10004675,Clothing,Formals,19.05,3,0.00,8.763,2018,9,September,Q3,46%
+US-2018-134026,26/04/18,Standard Class,JE-15745,United States ,Memphis,Tennessee,South,FUR-CH-10000513,Footwear,Sport shoes,831.94,8,0.20,-114.391,2018,4,April,Q2,-14%
+US-2018-134026,26/04/18,Standard Class,JE-15745,United States ,Memphis,Tennessee,South,FUR-FU-10003708,Footwear,Sneakers,97.04,2,0.20,1.213,2018,4,April,Q2,1%
+US-2018-134026,26/04/18,Standard Class,JE-15745,United States ,Memphis,Tennessee,South,OFF-ST-10004123,Clothing,Tops,72.78,1,0.20,-18.196,2018,4,April,Q2,-25%
+US-2018-118038,09/12/18,First Class,KB-16600,United States ,Houston,Texas,Central,OFF-BI-10004182,Clothing,Dresses,1.25,3,0.80,-1.934,2018,12,December,Q4,-155%
+US-2018-118038,09/12/18,First Class,KB-16600,United States ,Houston,Texas,Central,FUR-FU-10000260,Footwear,Sneakers,9.71,3,0.60,-5.825,2018,12,December,Q4,-60%
+US-2018-118038,09/12/18,First Class,KB-16600,United States ,Houston,Texas,Central,OFF-ST-10000615,Clothing,Tops,27.24,3,0.20,2.724,2018,12,December,Q4,10%
+US-2018-147606,26/11/18,Second Class,JE-15745,United States ,Houston,Texas,Central,FUR-FU-10003194,Footwear,Sneakers,19.30,5,0.60,-14.475,2018,11,November,Q4,-75%
+CA-2018-127208,12/06/18,First Class,SC-20770,United States ,Decatur,Alabama,South,OFF-AP-10002118,Clothing,Jeans,208.16,1,0.00,56.203,2018,6,June,Q2,27%
+CA-2018-127208,12/06/18,First Class,SC-20770,United States ,Decatur,Alabama,South,OFF-BI-10002309,Clothing,Dresses,16.74,3,0.00,8.035,2018,6,June,Q2,48%
+CA-2018-139451,12/10/18,Standard Class,DN-13690,United States ,San Francisco,California,West,OFF-AR-10002053,Clothing,Jackets,14.90,5,0.00,4.172,2018,10,October,Q4,28%
+CA-2018-139451,12/10/18,Standard Class,DN-13690,United States ,San Francisco,California,West,OFF-ST-10002370,Clothing,Tops,21.39,1,0.00,6.203,2018,10,October,Q4,29%
+CA-2018-149734,03/09/18,Standard Class,JC-16105,United States ,Durham,North Carolina,South,OFF-EN-10000927,Clothing,T-shirts ,200.98,7,0.20,62.808,2018,9,September,Q3,31%
+US-2018-119662,13/11/18,First Class,CS-12400,United States ,Chicago,Illinois,Central,OFF-ST-10003656,Clothing,Tops,230.38,3,0.20,-48.955,2018,11,November,Q4,-21%
+CA-2018-140088,28/05/18,Second Class,PO-18865,United States ,Columbia,South Carolina,South,FUR-CH-10000863,Footwear,Sport shoes,301.96,2,0.00,33.216,2018,5,May,Q2,11%
+CA-2018-155558,26/10/18,Standard Class,PG-18895,United States ,Rochester,Minnesota,Central,TEC-AC-10001998,Accessories,Belts,19.99,1,0.00,6.797,2018,10,October,Q4,34%
+CA-2018-155558,26/10/18,Standard Class,PG-18895,United States ,Rochester,Minnesota,Central,OFF-LA-10000134,Clothing,Socks,6.16,2,0.00,2.957,2018,10,October,Q4,48%
+CA-2018-159695,05/04/18,Second Class,GM-14455,United States ,Houston,Texas,Central,OFF-ST-10003442,Clothing,Tops,158.37,7,0.20,13.857,2018,4,April,Q2,9%
+CA-2018-109806,17/09/18,Standard Class,JS-15685,United States ,Los Angeles,California,West,OFF-AR-10004930,Clothing,Jackets,20.10,3,0.00,6.633,2018,9,September,Q3,33%
+CA-2018-109806,17/09/18,Standard Class,JS-15685,United States ,Los Angeles,California,West,TEC-PH-10004093,Accessories,Bags,73.58,2,0.20,8.278,2018,9,September,Q3,11%
+CA-2018-109806,17/09/18,Standard Class,JS-15685,United States ,Los Angeles,California,West,OFF-PA-10000304,Clothing,Formals,6.48,1,0.00,3.110,2018,9,September,Q3,48%
+CA-2018-149587,31/01/18,Second Class,KB-16315,United States ,Minneapolis,Minnesota,Central,OFF-PA-10003177,Clothing,Formals,12.96,2,0.00,6.221,2018,1,January,Q1,48%
+CA-2018-149587,31/01/18,Second Class,KB-16315,United States ,Minneapolis,Minnesota,Central,FUR-FU-10003799,Footwear,Sneakers,53.34,3,0.00,16.535,2018,1,January,Q1,31%
+CA-2018-149587,31/01/18,Second Class,KB-16315,United States ,Minneapolis,Minnesota,Central,OFF-BI-10002852,Clothing,Dresses,32.96,2,0.00,16.150,2018,1,January,Q1,49%
+US-2018-109484,06/11/18,Standard Class,RB-19705,United States ,Portland,Oregon,West,OFF-BI-10004738,Clothing,Dresses,5.68,1,0.70,-3.788,2018,11,November,Q4,-67%
+CA-2018-161018,09/11/18,Second Class,PN-18775,United States ,New York City,New York,East,FUR-FU-10000629,Footwear,Sneakers,96.53,7,0.00,40.543,2018,11,November,Q4,42%
+CA-2018-157833,17/06/18,First Class,KD-16345,United States ,San Francisco,California,West,OFF-BI-10001721,Clothing,Dresses,51.31,3,0.20,17.959,2018,6,June,Q2,35%
+CA-2018-149223,06/09/18,Standard Class,ER-13855,United States ,Saint Paul,Minnesota,Central,OFF-AP-10000358,Clothing,Jeans,77.88,6,0.00,22.585,2018,9,September,Q3,29%

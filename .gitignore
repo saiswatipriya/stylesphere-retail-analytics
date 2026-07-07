@@ -1,0 +1,7 @@
+*.docx
+*.doc
+
+~$*.docx
+~$*.doc
+
+~$ta Understanding.docx
